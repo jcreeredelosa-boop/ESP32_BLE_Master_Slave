@@ -125,7 +125,7 @@ If icons are not visible, open the PlatformIO alien-head icon in the left Activi
 
 ## 9. Screenshot checklist
 
-See `screenshots/SCREENSHOT_CHECKLIST.md`. Capture genuine output from the physical ESP32 devices, not example text.
+See `documentations`. Capture genuine output from the physical ESP32 devices, not example text.
 
 ## 10. GitHub
 
